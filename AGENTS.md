@@ -1,8 +1,9 @@
 # AGENTS.md
 
-- 所有的回應都使用繁體中文。
-- 專案所使用的程式語言為 Python。
-- 使用 conda 管理 Python 套件，環境名稱為 `iem_python`（例如：`conda run -n iem_python python ...`）。
+- 所有的回應都使用繁體中文
+- 使用 conda 管理 Python 套件
+- Conda 的環境是 `iem_python`
+- 專案所使用的程式語言為 Python
 
 Greenfield code-storage repo. Only `README.md`, `LICENSE`, and a Python `.gitignore` exist. Single `Initial commit`, no source code yet.
 
